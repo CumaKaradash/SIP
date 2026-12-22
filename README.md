@@ -213,3 +213,6 @@ The purpose of these items is not to provide an actionable attack playbook, but 
 - [3GPP TS 29.573 - 5G System; Security Edge Protection Proxy (SEPP)](https://www.3gpp.org/detail-page/29573)
 - [Cuma Karadash GitHub Profile](https://github.com/cumakaradash)
 
+## License
+
+[MIT](LICENSE)
